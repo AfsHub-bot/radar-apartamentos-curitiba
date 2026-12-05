@@ -2,21 +2,21 @@
 # Configurado para aluguel no Jardim Paulista.
 
 bairros:                   # nomes como aparecem nos portais (ZAP/Viva Real)
-  - Jardim Paulista
-cidade: São Paulo
-estado: SP
+  - Água Verde
+cidade: Curitiba 
+estado: PR
 
-area_minima_m2: 70         # o painel mostra a partir desta área
+area_minima_m2: 130         # o painel mostra a partir desta área
 
 # Tipos aceitos (apartamento inclui cobertura, duplex, flat etc.)
 tipos: [apartamento]
 
 # Comprar e/ou alugar
-negocios: [aluguel]
+negocios: [compra]
 
 # Orçamento (null = sem limite). Vale para os AVISOS; o painel mostra o mercado inteiro (filtro "Só no orçamento").
 # Aluguel: valor total mensal (aluguel + condomínio + IPTU quando disponível).
-preco_max_venda: null
+preco_max_venda: 2500000
 preco_max_aluguel: 12000
 
 # Sites monitorados (desligue algum colocando false)
@@ -30,10 +30,10 @@ fontes:
 
 # Avisos (WhatsApp via CallMeBot; também Telegram, ntfy ou e-mail — ver README).
 avisos:
-  area_minima_m2: 90           # só avisa imóveis com esta área ou mais
-  exigir_mobiliado: true       # só avisa anúncios marcados como mobiliados pelo portal
-  exigir_ar_condicionado: true # só avisa anúncios com ar-condicionado informado pelo portal
-  quartos_minimos: 2           # e com pelo menos estes quartos (anúncio sem a informação é avisado)
+  area_minima_m2: 130           # só avisa imóveis com esta área ou mais
+  exigir_mobiliado: false       # só avisa anúncios marcados como mobiliados pelo portal
+  exigir_ar_condicionado: false # só avisa anúncios com ar-condicionado informado pelo portal
+  quartos_minimos: 3           # e com pelo menos estes quartos (anúncio sem a informação é avisado)
   destacar_andar_alto_vista: false  # lê a descrição do anúncio (ZAP) para achar andar alto e vista livre
   perto_de_parque_m: 0         # destaque: até X m da borda de um parque de imoveis/parques.json (0 desliga)
   # true: anúncio novo só avisa com pelo menos um destaque — andar alto, vista livre, perto de parque, piscina
@@ -44,7 +44,7 @@ avisos:
   # churrasqueira_apto, churrasqueira_predio. Sem esta lista: andar alto, vista livre, parque e lazer do apto.
   # "piscina_predio" também marca piscina privativa.
   destaques: [piscina_predio, churrasqueira_apto]
-  imediato: [aluguel]          # avisados a cada coleta (de 2 em 2 horas): anúncio novo e queda de preço
+  imediato: [compra]          # avisados a cada coleta (de 2 em 2 horas): anúncio novo e queda de preço
   resumo_diario: []            # uma mensagem por dia: novos (com destaque, se exigido) e quedas de preço
   resumo_diario_hora: 19       # enviado na 1ª coleta a partir desta hora; cobre das 19h de ontem às 19h de hoje
 painel_url: https://dancunha95-droid.github.io/radar-apartamentos/   # aparece no fim do resumo diário
