@@ -92,7 +92,7 @@ transacoes:
 # O QuintoAndar busca por retângulo: com a área ativa, cobre o polígono inteiro; sem ela, só os bairros que têm
 # retângulo em imoveis/sources/quintoandar.py (VIEWPORTS) — para outros bairros, ative a área ou inclua o retângulo.
 area_de_interesse:
-  ativo: true
+  ativo: false
   avisar_sem_coordenadas: true   # anúncio sem localização passa (raro)
   bairros_extras: [Cerqueira César, Jardim América, Jardim Europa, Jardim Paulistano, Pinheiros]   # valendo só o que cair na área
   poligono: [[-23.56343, -46.67589], [-23.55900, -46.66882], [-23.56148, -46.66625], [-23.56310, -46.66344],
