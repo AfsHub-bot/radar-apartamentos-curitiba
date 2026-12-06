@@ -158,5 +158,10 @@
     "price": 13900
    }
   }
+ },
+ {
+  "date": "2026-12-06",
+  "rent_basis": "total",
+  "groups": {}
  }
 ]
