@@ -163,5 +163,10 @@
   "date": "2026-12-06",
   "rent_basis": "total",
   "groups": {}
+ },
+ {
+  "date": "2026-12-07",
+  "rent_basis": "total",
+  "groups": {}
  }
 ]
